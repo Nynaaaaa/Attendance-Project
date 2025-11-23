@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Suivi de Présence</title>
+  <link rel="stylesheet" href="Tbl1.css">
+</head>
+<body>
+  <h1>Tableau de Présence</h1>
+  <table id="presenceTable">
+    <thead>
+      <tr>
+        <th>Nom</th>
+        <th>Prénom</th>
+        <th>Sessions</th>
+        <th>Participation</th>
+        <th>Message</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Sara</td>
+        <td>Ali</td>
+        <td>✓ ✓ ✓</td>
+        <td>P P</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>loubna</td>
+        <td>Ali</td>
+        <td>✓ ✓ ✓ ✓ ✓ ✓</td>
+        <td>P P  P P  P P </td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Rania</td>
+        <td>Sousina</td>
+        <td>✓ ✓ ✓</td>
+        <td>P P P</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Ajouter un étudiant</h2>
+  <form id="addStudentForm">
+    <label>ID Étudiant: <input type="text" id="studentId" required></label><br>
+    <label>Nom: <input type="text" id="lastName" required></label><br>
+    <label>Prénom: <input type="text" id="firstName" required></label><br>
+    <label>Email: <input type="email" id="email" required></label><br>
+    <button type="submit">Ajouter</button>
+    <div id="formErrors"></div>
+  </form>
+<div id="statsContainer">
+  <h3>Statistiques générales</h3>
+  <p id="studentCount"></p>
+  <p id="totalAbsences"></p>
+  <canvas id="absenceChart" width="400" height="200"></canvas>
+</div>
+
+  <script src="Tbl1.js"></script>
+</body>
+</html>
