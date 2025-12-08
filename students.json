@@ -1,0 +1,31 @@
+[
+    {
+        "student_id": "1",
+        "name": "f",
+        "group": "7"
+    },
+    {
+        "student_id": "345",
+        "name": "kiko.l",
+        "group": "9",
+        "added_at": "2025-12-07T09:34:32+00:00"
+    },
+    {
+        "student_id": "987",
+        "name": "dd",
+        "group": "5",
+        "added_at": "2025-12-07T09:35:04+00:00"
+    },
+    {
+        "student_id": "123",
+        "name": "dd",
+        "group": "3",
+        "added_at": "2025-12-07T09:39:48+00:00"
+    },
+    {
+        "student_id": "34534",
+        "name": "gg",
+        "group": "3",
+        "added_at": "2025-12-07T09:42:11+00:00"
+    }
+]

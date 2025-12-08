@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ajouter un étudiant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="brand">
+        
+        <div>
+          <div class="h1">Gestion étudiants</div>
+        
+        </div>
+      </div>
+      
+    </div>
+
+    <form action="add_student.php" method="POST" novalidate>
+      <div class="form-row">
+        <label for="student_id">Student ID</label>
+        <input id="student_id" name="student_id" type="text" required placeholder="ex: 2025001">
+      </div>
+
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required placeholder="ex: Lyna.F">
+      </div>
+
+      <div class="form-row">
+        <label for="group">Group</label>
+        <input id="group" name="group" type="text" required placeholder="ex: G1 / A">
+      </div>
+
+      <div class="form-row full">
+        <div style="display:flex; gap:8px; align-items:center;">
+          <button class="btn" type="submit">➕ Add student</button>
+          <a class="btn secondary" href="form.html" role="button">Reset</a>
+        </div>
+        <div class="small">Tous les champs sont requis.</div>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
